@@ -36,6 +36,17 @@ export const projects: Project[] = [
     internalLink: true,
   },
   {
+    id: 'qr',
+    title: 'QR Code Generator',
+    description:
+      'A fully customizable QR code generator that runs entirely in your browser. Nine content types (WiFi, vCard, calendar and more), gradients, module and eye shapes and logo embedding, with a live check that the result scans — exported as true vector SVG, PDF and EPS, plus PNG.',
+    url: 'https://gregnazario.github.io/qrcode/',
+    category: 'tool',
+    techStack: ['Rust', 'WebAssembly', 'Zero-install'],
+    screenshot: '/screenshots/qr.png',
+    githubUrl: 'https://github.com/gregnazario/qrcode',
+  },
+  {
     id: 'move-playground',
     title: 'Move Playground',
     description:
